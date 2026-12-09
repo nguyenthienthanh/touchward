@@ -23,6 +23,8 @@ For the full app build, signing certificate, install and run steps, follow "Buil
 
 ## Before you open a PR or commit
 
+Score the change with [docs/QC_RUBRIC.md](docs/QC_RUBRIC.md) and paste the filled scorecard into the PR description.
+
 - `swift test` passes and covers the change.
 - User-facing behaviour changes update `README.md` and `README.vi.md` together.
 - Hardware claims (tested panels, controllers) come from a real run, not assumption; say which hardware you used.
